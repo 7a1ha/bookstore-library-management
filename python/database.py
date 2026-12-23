@@ -9,3 +9,36 @@ def db_connection():
         password=db_config.DB_PASSWORD,
         database=db_config.DB_NAME,
     )
+
+
+def run_query(query, params=()):
+    conn = db_connection()
+    if conn is None:
+        print("Database connection failed.")
+        return []
+
+    cursor = conn.cursor()
+    cursor.execute(query, params)
+    rows = cursor.fetchall()
+
+    cursor.close()
+    conn.close()
+    return rows
+
+
+def run_change(query, params=()):
+    conn = db_connection()
+    if conn is None:
+        return False
+
+    try:
+        cursor = conn.cursor()
+        cursor.execute(query, params)
+        conn.commit()
+        cursor.close()
+        conn.close()
+        return True
+    except mysql.connector.error as e:
+        print("Database error:", e)
+        conn.close()
+        return False

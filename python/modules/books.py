@@ -1,4 +1,4 @@
-from database import db_connection
+from database import run_query
 
 ADVANCED_FIELDS = {
     "1": "title",
@@ -6,21 +6,6 @@ ADVANCED_FIELDS = {
     "3": "genre",
     "4": "isbn",
 }
-
-
-def run_query(query, params):
-    conn = db_connection()
-    if conn is None:
-        print("Database connection failed.")
-        return []
-
-    cursor = conn.cursor()
-    cursor.execute(query, params)
-    rows = cursor.fetchall()
-
-    cursor.close()
-    conn.close()
-    return rows
 
 
 def search_all(keyword):
