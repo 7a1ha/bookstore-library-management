@@ -42,3 +42,23 @@ def run_change(query, params=()):
         print("Database error:", e)
         conn.close()
         return False
+
+
+def run_transaction(statements):
+    conn = db_connection()
+    if conn is None:
+        return False
+
+    try:
+        cursor = conn.cursor()
+        for query, params in statements:
+            cursor.execute(query, params)
+        conn.commit()
+        cursor.close()
+        conn.close()
+        return True
+    except mysql.connector.Error as e:
+        print("Database error:", e)
+        conn.rollback()
+        conn.close()
+        return False

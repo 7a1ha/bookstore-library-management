@@ -72,3 +72,14 @@ def advanced_search():
             print("Search cancelled.")
             continue
         print_books(search_by_field(keyword, field))
+
+
+def get_book(book_id):
+    query = (
+        "SELECT book_id, title, author, genre, price, available_copies "
+        "FROM Books WHERE book_id = %s"
+    )
+    rows = run_query(query, (book_id,))
+    if len(rows) == 0:
+        return None
+    return rows[0]
