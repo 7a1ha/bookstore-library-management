@@ -1,4 +1,4 @@
-from modules import books, members
+from modules import books, members, transactions
 
 
 def main():
@@ -11,6 +11,9 @@ def main():
         print("\n MEMBERS")
         print("  3. Register a member")
         print("  4. Find a member")
+        print("\n BORROWING")
+        print("  5. Issue a book")
+        print("  6. Return a book")
         print("\n  0. Exit")
         choice = input("\n Choose an option: ").strip()
 
@@ -22,6 +25,10 @@ def main():
             members.register_member()
         elif choice == "4":
             members.find_member()
+        elif choice == "5":
+            transactions.issue_a_book()
+        elif choice == "6":
+            transactions.return_a_book()
         elif choice == "0":
             print("Goodbye!")
             break
