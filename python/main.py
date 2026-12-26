@@ -1,4 +1,4 @@
-from modules import books, members, transactions
+from modules import analytics, books, members, transactions
 
 
 def main():
@@ -14,6 +14,9 @@ def main():
         print("\n BORROWING")
         print("  5. Issue a book")
         print("  6. Return a book")
+        print("\n REPORTS")
+        print("  7. Unreturned books")
+        print("  8. Borrowing chart")
         print("\n  0. Exit")
         choice = input("\n Choose an option: ").strip()
 
@@ -29,6 +32,10 @@ def main():
             transactions.issue_a_book()
         elif choice == "6":
             transactions.return_a_book()
+        elif choice == "7":
+            analytics.show_unreturned_books()
+        elif choice == "8":
+            analytics.show_genre_chart()
         elif choice == "0":
             print("Goodbye!")
             break
