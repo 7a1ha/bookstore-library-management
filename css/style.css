@@ -1,0 +1,44 @@
+body {
+  background-color: #faf6ee;
+  color: #3b2f2a;
+}
+
+a {
+  color: #8a4b2a;
+}
+
+a:hover {
+  color: #5e3219;
+}
+
+.navbar {
+  background-color: #efe3cf;
+  --bs-navbar-brand-color: #3b2f2a;
+  --bs-navbar-brand-hover-color: #6b4f3a;
+}
+
+.hero {
+  background-color: #e6d5b8;
+}
+
+.btn-primary {
+  background-color: #6b4f3a;
+  border-color: #6b4f3a;
+}
+
+.btn-primary:hover {
+  background-color: #523b2b;
+  border-color: #523b2b;
+}
+
+footer {
+  background-color: #3b2f2a;
+  color: #faf6ee;
+}
+
+.card-img-top {
+  height: 320px;
+  object-fit: contain;
+  background-color: #efe3cf;
+  padding: 1rem;
+}
