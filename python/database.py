@@ -38,7 +38,7 @@ def run_change(query, params=()):
         cursor.close()
         conn.close()
         return True
-    except mysql.connector.error as e:
+    except mysql.connector.Error as e:
         print("Database error:", e)
         conn.close()
         return False
