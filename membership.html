@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Membership Inquiry | The Reading Room</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <nav class="navbar navbar-expand-md">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="images/logo.svg" alt="The Reading Room logo" width="30" height="30" class="me-2">
+        The Reading Room
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="membership.html">Membership</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="flex-grow-1">
+
+    <section class="hero text-center py-5">
+      <div class="container">
+        <h1 class="mb-2">Membership inquiry</h1>
+        <p class="lead mb-0">Tell us a little about yourself and we will get in touch about joining.</p>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-lg-6">
+
+            <form>
+              <div class="mb-3">
+                <label for="fullName" class="form-label">Full name</label>
+                <input type="text" class="form-control" id="fullName" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="phone" class="form-label">Phone (optional)</label>
+                <input type="tel" class="form-control" id="phone">
+              </div>
+
+              <div class="mb-3">
+                <label for="membershipType" class="form-label">Membership type</label>
+                <select class="form-select" id="membershipType" required>
+                  <option value="" selected disabled>Choose a type</option>
+                  <option>Standard</option>
+                  <option>Premium</option>
+                  <option>Student</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label for="message" class="form-label">Message (optional)</label>
+                <textarea class="form-control" id="message" rows="4"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Send inquiry</button>
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="text-center py-4">
+    <div class="container">
+      <p class="mb-1">
+        <a class="link-light" href="index.html">Home</a> |
+        <a class="link-light" href="about.html">About</a> |
+        <a class="link-light" href="membership.html">Membership</a>
+      </p>
+      <p class="small mb-0">&copy; 2026 The Reading Room.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
